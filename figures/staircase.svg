@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" role="img" aria-label="The staircase Lambda(t), with the known values and upper bounds of phi(t)">
+<style>
+  :root { --ink:#0e1116; --muted:#3b434e; --rule:#d5dae2; --accent:#7a1f2b; --bg:#f8f9fb; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e7eaee; --muted:#c3cad4; --rule:#2b313a; --accent:#e08a94; --bg:#12151a; }
+  }
+  text { font-family: Georgia, "Times New Roman", serif; font-size: 13px; fill: var(--muted); }
+  .ink  { fill: var(--ink); }      .acc  { fill: var(--accent); }    .bg { fill: var(--bg); }
+  .line { stroke: var(--ink); stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: var(--ink); stroke-width: 0.9; fill: none; }
+  .aline{ stroke: var(--accent); stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .axis { stroke: var(--rule); stroke-width: 1; fill: none; }
+  .tri  { fill: var(--accent); fill-opacity: 0.16; }
+  .open { fill: var(--bg); stroke: var(--ink); stroke-width: 1.2; }
+  .mid  { text-anchor: middle; }   .end { text-anchor: end; }   .strong { fill: var(--ink); }
+  .atext{ fill: var(--accent); }
+</style>
+<polyline class="axis" points="44,14 44,240 402,240"/>
+<text class="end" x="36" y="215.3">4</text>
+<text class="end" x="36" y="186.6">5</text>
+<text class="end" x="36" y="157.9">6</text>
+<text class="end" x="36" y="129.3">7</text>
+<text class="end" x="36" y="100.6">8</text>
+<text class="end" x="36" y="71.9">9</text>
+<text class="end" x="36" y="43.2">10</text>
+<text class="mid" x="55.9" y="258">10</text>
+<text class="mid" x="85.8" y="258">20</text>
+<text class="mid" x="130.5" y="258">35</text>
+<text class="mid" x="193.2" y="258">56</text>
+<text class="mid" x="276.7" y="258">84</text>
+<text class="mid" x="384.1" y="258">120</text>
+<polygon class="ink" fill-opacity="0.07" points="58.9,211.3 82.8,211.3 82.8,240 58.9,240"/>
+<polyline class="line" style="stroke-width:1.6" points="58.9,211.3 82.8,211.3"/>
+<polygon class="ink" fill-opacity="0.07" points="88.8,182.6 127.5,182.6 127.5,240 88.8,240"/>
+<polyline class="line" style="stroke-width:1.6" points="88.8,182.6 127.5,182.6"/>
+<polygon class="ink" fill-opacity="0.07" points="133.5,153.9 190.2,153.9 190.2,240 133.5,240"/>
+<polyline class="line" style="stroke-width:1.6" points="133.5,153.9 190.2,153.9"/>
+<polygon class="ink" fill-opacity="0.07" points="196.2,125.3 273.7,125.3 273.7,240 196.2,240"/>
+<polyline class="line" style="stroke-width:1.6" points="196.2,125.3 273.7,125.3"/>
+<polygon class="ink" fill-opacity="0.07" points="279.7,96.6 381.1,96.6 381.1,240 279.7,240"/>
+<polyline class="line" style="stroke-width:1.6" points="279.7,96.6 381.1,96.6"/>
+<polyline class="aline" style="stroke-width:2.6" points="44,211.3 55.9,211.3 55.9,182.6 85.8,182.6 85.8,153.9 130.5,153.9 130.5,125.3 193.2,125.3 193.2,96.6 276.7,96.6 276.7,67.9 384.1,67.9 384.1,39.2 402,39.2"/>
+<circle class="acc" stroke="var(--bg)" stroke-width="1.4" cx="55.9" cy="182.6" r="5"/>
+<circle class="acc" stroke="var(--bg)" stroke-width="1.4" cx="85.8" cy="153.9" r="5"/>
+<circle class="acc" stroke="var(--bg)" stroke-width="1.4" cx="130.5" cy="125.3" r="5"/>
+<circle class="acc" stroke="var(--bg)" stroke-width="1.4" cx="193.2" cy="96.6" r="5"/>
+<circle class="acc" stroke="var(--bg)" stroke-width="1.4" cx="276.7" cy="67.9" r="5"/>
+<circle class="acc" stroke="var(--bg)" stroke-width="1.4" cx="384.1" cy="39.2" r="5"/>
+<text class="end atext" x="270.7" y="87.6">Λ(<tspan font-style="italic">t</tspan>)</text>
+<text class="mid strong" x="330.4" y="114.6"><tspan font-style="italic">φ</tspan>(<tspan font-style="italic">t</tspan>) ≤ Λ(<tspan font-style="italic">t</tspan>) − 1</text>
+<text class="end" x="402" y="276"><tspan font-style="italic">t</tspan></text>
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 290" role="img" aria-label="The Paley graph on 13 vertices with its 26 triangles shaded and its outer cycle marked">
+<style>
+  :root { --ink:#0e1116; --muted:#3b434e; --rule:#d5dae2; --accent:#7a1f2b; --bg:#f8f9fb; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e7eaee; --muted:#c3cad4; --rule:#2b313a; --accent:#e08a94; --bg:#12151a; }
+  }
+  text { font-family: Georgia, "Times New Roman", serif; font-size: 13px; fill: var(--muted); }
+  .ink  { fill: var(--ink); }      .acc  { fill: var(--accent); }    .bg { fill: var(--bg); }
+  .line { stroke: var(--ink); stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: var(--ink); stroke-width: 0.9; fill: none; }
+  .aline{ stroke: var(--accent); stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .axis { stroke: var(--rule); stroke-width: 1; fill: none; }
+  .tri  { fill: var(--accent); fill-opacity: 0.16; }
+  .open { fill: var(--bg); stroke: var(--ink); stroke-width: 1.2; }
+  .mid  { text-anchor: middle; }   .end { text-anchor: end; }   .strong { fill: var(--ink); }
+  .atext{ fill: var(--accent); }
+</style>
+<polygon class="ink" fill-opacity="0.055" points="210,25 265.8,38.7 322.2,187.6"/>
+<polygon class="ink" fill-opacity="0.055" points="210,25 265.8,38.7 90.9,130.5"/>
+<polygon class="ink" fill-opacity="0.055" points="210,25 329.1,130.5 322.2,187.6"/>
+<polygon class="ink" fill-opacity="0.055" points="210,25 329.1,130.5 154.2,38.7"/>
+<polygon class="ink" fill-opacity="0.055" points="210,25 97.8,187.6 90.9,130.5"/>
+<polygon class="ink" fill-opacity="0.055" points="210,25 97.8,187.6 154.2,38.7"/>
+<polygon class="ink" fill-opacity="0.055" points="265.8,38.7 308.8,76.8 289.6,234.8"/>
+<polygon class="ink" fill-opacity="0.055" points="265.8,38.7 308.8,76.8 111.2,76.8"/>
+<polygon class="ink" fill-opacity="0.055" points="265.8,38.7 322.2,187.6 289.6,234.8"/>
+<polygon class="ink" fill-opacity="0.055" points="265.8,38.7 90.9,130.5 111.2,76.8"/>
+<polygon class="ink" fill-opacity="0.055" points="308.8,76.8 329.1,130.5 238.7,261.5"/>
+<polygon class="ink" fill-opacity="0.055" points="308.8,76.8 329.1,130.5 154.2,38.7"/>
+<polygon class="ink" fill-opacity="0.055" points="308.8,76.8 289.6,234.8 238.7,261.5"/>
+<polygon class="ink" fill-opacity="0.055" points="308.8,76.8 111.2,76.8 154.2,38.7"/>
+<polygon class="ink" fill-opacity="0.055" points="329.1,130.5 322.2,187.6 181.3,261.5"/>
+<polygon class="ink" fill-opacity="0.055" points="329.1,130.5 238.7,261.5 181.3,261.5"/>
+<polygon class="ink" fill-opacity="0.055" points="322.2,187.6 289.6,234.8 130.4,234.8"/>
+<polygon class="ink" fill-opacity="0.055" points="322.2,187.6 181.3,261.5 130.4,234.8"/>
+<polygon class="ink" fill-opacity="0.055" points="289.6,234.8 238.7,261.5 97.8,187.6"/>
+<polygon class="ink" fill-opacity="0.055" points="289.6,234.8 130.4,234.8 97.8,187.6"/>
+<polygon class="ink" fill-opacity="0.055" points="238.7,261.5 181.3,261.5 90.9,130.5"/>
+<polygon class="ink" fill-opacity="0.055" points="238.7,261.5 97.8,187.6 90.9,130.5"/>
+<polygon class="ink" fill-opacity="0.055" points="181.3,261.5 130.4,234.8 111.2,76.8"/>
+<polygon class="ink" fill-opacity="0.055" points="181.3,261.5 90.9,130.5 111.2,76.8"/>
+<polygon class="ink" fill-opacity="0.055" points="130.4,234.8 97.8,187.6 154.2,38.7"/>
+<polygon class="ink" fill-opacity="0.055" points="130.4,234.8 111.2,76.8 154.2,38.7"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="210,25 265.8,38.7"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="210,25 329.1,130.5"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="210,25 322.2,187.6"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="210,25 97.8,187.6"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="210,25 90.9,130.5"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="210,25 154.2,38.7"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="265.8,38.7 308.8,76.8"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="265.8,38.7 322.2,187.6"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="265.8,38.7 289.6,234.8"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="265.8,38.7 90.9,130.5"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="265.8,38.7 111.2,76.8"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="308.8,76.8 329.1,130.5"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="308.8,76.8 289.6,234.8"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="308.8,76.8 238.7,261.5"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="308.8,76.8 111.2,76.8"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="308.8,76.8 154.2,38.7"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="329.1,130.5 322.2,187.6"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="329.1,130.5 238.7,261.5"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="329.1,130.5 181.3,261.5"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="329.1,130.5 154.2,38.7"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="322.2,187.6 289.6,234.8"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="322.2,187.6 181.3,261.5"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="322.2,187.6 130.4,234.8"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="289.6,234.8 238.7,261.5"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="289.6,234.8 130.4,234.8"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="289.6,234.8 97.8,187.6"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="238.7,261.5 181.3,261.5"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="238.7,261.5 97.8,187.6"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="238.7,261.5 90.9,130.5"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="181.3,261.5 130.4,234.8"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="181.3,261.5 90.9,130.5"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="181.3,261.5 111.2,76.8"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="130.4,234.8 97.8,187.6"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="130.4,234.8 111.2,76.8"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="130.4,234.8 154.2,38.7"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="97.8,187.6 90.9,130.5"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="97.8,187.6 154.2,38.7"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="90.9,130.5 111.2,76.8"/>
+<polyline class="thin" style="stroke:var(--muted);stroke-width:0.8;stroke-opacity:0.75" points="111.2,76.8 154.2,38.7"/>
+<polygon class="aline" style="stroke-width:5.5" points="210,25 265.8,38.7 308.8,76.8 329.1,130.5 322.2,187.6 289.6,234.8 238.7,261.5 181.3,261.5 130.4,234.8 97.8,187.6 90.9,130.5 111.2,76.8 154.2,38.7"/>
+<circle class="ink" stroke="var(--bg)" stroke-width="1.6" cx="210" cy="25" r="5.4"/>
+<circle class="ink" stroke="var(--bg)" stroke-width="1.6" cx="265.8" cy="38.7" r="5.4"/>
+<circle class="ink" stroke="var(--bg)" stroke-width="1.6" cx="308.8" cy="76.8" r="5.4"/>
+<circle class="ink" stroke="var(--bg)" stroke-width="1.6" cx="329.1" cy="130.5" r="5.4"/>
+<circle class="ink" stroke="var(--bg)" stroke-width="1.6" cx="322.2" cy="187.6" r="5.4"/>
+<circle class="ink" stroke="var(--bg)" stroke-width="1.6" cx="289.6" cy="234.8" r="5.4"/>
+<circle class="ink" stroke="var(--bg)" stroke-width="1.6" cx="238.7" cy="261.5" r="5.4"/>
+<circle class="ink" stroke="var(--bg)" stroke-width="1.6" cx="181.3" cy="261.5" r="5.4"/>
+<circle class="ink" stroke="var(--bg)" stroke-width="1.6" cx="130.4" cy="234.8" r="5.4"/>
+<circle class="ink" stroke="var(--bg)" stroke-width="1.6" cx="97.8" cy="187.6" r="5.4"/>
+<circle class="ink" stroke="var(--bg)" stroke-width="1.6" cx="90.9" cy="130.5" r="5.4"/>
+<circle class="ink" stroke="var(--bg)" stroke-width="1.6" cx="111.2" cy="76.8" r="5.4"/>
+<circle class="ink" stroke="var(--bg)" stroke-width="1.6" cx="154.2" cy="38.7" r="5.4"/>
+</svg>
